@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 176">
+<defs>
+<radialGradient id="gold" cx=".38" cy=".22" r=".8"><stop stop-color="#ffdf85"/><stop offset=".82" stop-color="#f8b24b"/><stop offset="1" stop-color="#e99837"/></radialGradient>
+<pattern id="dots" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="4" cy="7" r="2.5" fill="#c67923"/><circle cx="18" cy="18" r="1.9" fill="#fff4be"/><circle cx="17" cy="6" r="1.3" fill="#d98225"/></pattern>
+</defs>
+<g stroke="#794727" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+<g fill="#ec9c3b"><ellipse cx="57" cy="151" rx="19" ry="11"/><ellipse cx="124" cy="151" rx="19" ry="11"/></g>
+<path id="puff" d="M21 83Q15 70 26 56Q27 39 45 33Q54 18 73 21Q83 10 101 18Q123 15 134 30Q155 34 155 53Q170 61 164 83Q174 97 161 113Q155 135 139 137Q120 156 99 149Q82 156 62 146Q40 148 35 129Q16 125 20 107Q9 94 21 83Z" fill="url(#gold)"/>
+<use href="#puff" fill="url(#dots)" opacity=".3"/>
+<g fill="#f78d6a" stroke="none"><ellipse cx="48" cy="88" rx="11" ry="7"/><ellipse cx="137" cy="88" rx="11" ry="7"/></g>
+<g stroke="#53301e" fill="none" stroke-width="5"><path d="M48 74q8-14 17 0m54 0q8-14 17 0"/></g>
+<path fill="#743829" d="M79 80Q92 85 105 80C104 105 81 104 79 80Z"/><path stroke="none" fill="#fc8973" d="M85 92q7-7 14 0-7 8-14 0"/>
+<g transform="rotate(9 92 23)"><path fill="#fff7e4" d="M52 31V19L67 6Q99 0 132 9L140 18 128 33Z"/><path fill="#fffef5" d="M52 30Q48 18 59 17Q87 13 120 17Q130 18 128 33Q93 27 52 30Z"/><path stroke="#88a57a" stroke-width="2.5" fill="none" d="M101 28q6-18 20 3m-14-2q4-10 9 1"/></g>
+<g transform="rotate(-12 117 133)"><rect x="92" y="103" width="54" height="65" rx="5" fill="#416857" stroke="#354939"/><g stroke="#f7da94" fill="none" stroke-width="1.7"><circle cx="119" cy="140" r="12"/><path d="M107 140h24m-12-12q-11 12 0 24 11-12 0-24Z"/></g><text x="119" y="120" font-size="8" text-anchor="middle" stroke="none" fill="#fff0af" font-family="sans-serif" font-weight="bold">PASSPORT</text></g>
+<path fill="#ffc05e" d="M29 106C8 86-7 107 22 122m126-17c22-8 20 19-1 21-16 0-13-17 1-21Z"/></g></svg>
